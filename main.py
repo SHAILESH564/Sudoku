@@ -3,7 +3,6 @@ import random
 import copy
 import time
 
-
 pygame.init()
 pygame.display.set_caption("SUDOKU")
 
